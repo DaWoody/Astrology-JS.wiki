@@ -1,6 +1,7 @@
 ## How to use the [Astrology](Home) class
 ***
 [Go back](Home)
+
 Within the web-pages/applications you would like to use the class, you should include the script, within the ```<head>..</head>``` section or preferably within the last section
 of the ```<body>..</body>``` section, such as for instance
 
