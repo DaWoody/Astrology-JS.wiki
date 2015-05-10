@@ -1,7 +1,6 @@
-# [Astrology](Home)
-***
 ## Version Information
 ***
+[Go back](Home)
 
 * v0.3
 * Refactored the addDate() method to be called addDay(). Updated the addDay() and addMonth() methods to be a bit more robust with the input provided, should now be more flexible
