@@ -41,7 +41,7 @@ and ```addMonth(monthNameOrMonthNumber)``` which takes in a string with a valid 
 
 astrology.addDay(dayNumber);
 
-astrology.addMonth(monthName);
+astrology.addMonth(monthNameOrMonthNumber);
 
 ```
 
