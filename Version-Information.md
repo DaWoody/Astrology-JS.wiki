@@ -2,6 +2,10 @@
 ***
 [Go back](Home)
 
+* v0.4
+* Added the method addFullDateString(dateString) which takes in a date string with the format YYYY-MM-DD
+to provide an alternative way of adding the date of a user to the instantiated astrology class.
+
 * v0.3
 * Refactored the addDate() method to be called addDay(). Updated the addDay() and addMonth() methods to be a bit more robust with the input provided, should now be more flexible
 towards inputs. addDay() should be able to take any number string and convert it to a number between 1-31 or at least put the default value to 31 if
