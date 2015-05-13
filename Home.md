@@ -20,3 +20,4 @@ what a specific zodiac sign entails. The source for the json data could be alter
 
 Go check out [How to use the Astrology class](How to use the Astrology class) to get more information.
 
+.. if you want a more hands on example on how to implement the class in a simple html example check out [Html implementation code example](https://github.com/DaWoody/Astrology-JS/wiki/Html-implementation-code-example)
