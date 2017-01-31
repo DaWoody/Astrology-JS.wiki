@@ -2,6 +2,9 @@
 ***
 [Go back](Home)
 
+* v0.5
+* No code changes. Added version information to ```package.json``` so the class is ready to be pushed to [npm](https://www.npmjs.com)
+
 * v0.4
 * Added the method addFullDateString(dateString) which takes in a date string with the format YYYY-MM-DD
 to provide an alternative way of adding the date of a user to the instantiated astrology class.
