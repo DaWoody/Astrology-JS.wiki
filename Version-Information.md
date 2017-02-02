@@ -2,6 +2,9 @@
 ***
 [Go back](Home)
 
+* v0.6
+* No code changes. Just updated and added ```download``` and ```version``` information images to the *README.md*
+
 * v0.5
 * No code changes. Added version information to ```package.json``` so the class is ready to be pushed to [npm](https://www.npmjs.com)
 
